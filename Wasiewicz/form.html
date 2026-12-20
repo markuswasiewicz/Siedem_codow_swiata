@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Marek Wąsiewicz">
+    <meta name="keywords" content="7 cudów świata, zabytki, architektura, podróże">
+    <meta name="description" content="Krótka ankieta o siedmiu cudach świata">
+    <title>Ankieta – 7 cudów świata</title>
+    <link rel="stylesheet" type="text/css" href="style_M_W.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="foto/logo.png" alt="Logo - Chichén Itzá">
+            <h1 id="pierogi_header">Ankieta</h1>
+        </div>
+        <p id="autor">Autor: Marek Wąsiewicz</p>
+    </header>
+    <nav class="topnav">
+        <a href="index.html">Cuda świata</a>
+        <a href="cuda.html">Opisy i mapa</a>
+        <a class="active" href="form.html">Ankieta</a>
+    </nav>
+    <main class="strona">
+        <h2>Ankieta</h2>
+        <form action="#" method="get">
+            <label for="fname">Jak się nazywasz:</label><br>
+            <input id="fname" type="text" name="fname" required><br>
+            <p>Który cud świata podoba Ci się najbardziej:</p>
+            <input type="radio" name="fav_cud" id="chichen" value="chichen">
+            <label for="chichen">Chichén Itzá</label><br>
+            <input type="radio" name="fav_cud" id="chrystus" value="chrystus">
+            <label for="chrystus">Chrystus Odkupiciel</label><br>
+            <input type="radio" name="fav_cud" id="mur" value="mur">
+            <label for="mur">Wielki Mur Chiński</label><br>
+            <input type="radio" name="fav_cud" id="machu" value="machu">
+            <label for="machu">Machu Picchu</label><br>
+            <input type="radio" name="fav_cud" id="petra" value="petra">
+            <label for="petra">Petra</label><br>
+            <input type="radio" name="fav_cud" id="koloseum" value="koloseum">
+            <label for="koloseum">Koloseum</label><br>
+            <input type="radio" name="fav_cud" id="tadz" value="tadz">
+            <label for="tadz">Tadź Mahal</label><br>
+            <p><label for="odwiedzone">Ile z tych cudów udało Ci się odwiedzić:</label></p>
+            <select id="odwiedzone" name="odwiedzone">
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+            </select><br><br>
+            <label for="ocena">Oceń stronę w skali od 1 do 10:</label><br>
+            <input type="number" id="ocena" name="ocena" min="1" max="10" value="5"><br><br>
+            <label for="kolor">Jakiego koloru jest według Ciebie najpiękniejszy cud:</label><br>
+            <input type="color" id="kolor" name="kolor"><br><br>
+            <input type="submit" value="Wyślij">
+            <input type="reset" value="Wyczyść">
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Marek Wąsiewicz, klasa ........</p>
+    </footer>
+</body>
+</html>
